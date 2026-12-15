@@ -1,0 +1,19 @@
+User-agent: *
+Allow: /
+Disallow:
+
+Sitemap: https://avenueelite.github.io/img-sitemap-ar.xml
+
+Sitemap: https://avenueelite.github.io/img-sitemap-de.xml
+
+Sitemap: https://avenueelite.github.io/img-sitemap-eng.xml
+
+Sitemap: https://avenueelite.github.io/img-sitemap-rus.xml
+
+Sitemap: https://avenueelite.github.io/sitemap.xml
+
+Sitemap: https://avenueelite.github.io/sitemap-de.xml
+
+Sitemap: https://avenueelite.github.io/sitemapeng.xml
+
+Sitemap: https://avenueelite.github.io/sitemap-rus.xml
